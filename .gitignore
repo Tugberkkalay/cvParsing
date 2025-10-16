@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node/JS
+node_modules/
+.yarn/
+.pnp.*
+*.log
+
+# Env
+.env
+*.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Lock: takıma göre birini kullan
+# package-lock.json
+# yarn.lock

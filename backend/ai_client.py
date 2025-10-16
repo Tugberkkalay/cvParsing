@@ -2,7 +2,7 @@ import os, json, time, traceback
 from typing import Dict, Any, Optional
 from openai import OpenAI
 
-os.environ["OPENAI_API_KEY"] = "REDACTED"
+os.environ["OPENAI_API_KEY"] ="OPENAI_API_KEY=sk-***************"
 
 
 class AIClient:
